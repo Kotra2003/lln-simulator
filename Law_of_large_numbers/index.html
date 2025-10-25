@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Law of Large Numbers Simulator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Law of Large Numbers (LLN) Simulator</h1>
+
+    <section class="section">
+      <h2>Simulation Parameters</h2>
+      <div class="inputs">
+        <input type="number" id="p" step="0.01" placeholder="p (probability of success, e.g. 0.5)">
+        <input type="number" id="m" placeholder="m (number of trajectories)">
+        <input type="number" id="n" placeholder="n (number of trials per trajectory)">
+        <button onclick="simulateLLN()">Simulate</button>
+      </div>
+    </section>
+
+    <section class="charts">
+      <div class="chart-container">
+        <canvas id="mainChart"></canvas>
+      </div>
+      <div class="chart-container small">
+        <canvas id="histogram"></canvas>
+      </div>
+    </section>
+
+    <p class="explanation">
+      The Law of Large Numbers states that as the number of trials n increases,
+      the relative frequency f(n) = successes / n tends to approach the true probability p.
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
